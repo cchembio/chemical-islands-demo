@@ -1,0 +1,23 @@
+Chemical Islands
+Copyright (c) 2026 Ricardo Mata. All rights reserved.
+
+This is not an open-source licence.
+
+1. Playing. You may play the copies of the game that the copyright holder publishes, free of charge where they are
+   offered free of charge.
+
+2. Teaching. Schools, universities and other places of education may use the browser version published by the
+   copyright holder in their teaching, free of charge. This includes showing it in class, setting it as an exercise,
+   and using screenshots of it in teaching material, as long as the game is named.
+
+3. Everything else needs written permission from the copyright holder. In particular, you may not copy, change,
+   redistribute, host or sell the game, its source code, its art or its text, in whole or in part. Rights that the law
+   gives you regardless of this licence are not affected.
+
+4. Work by others in the game keeps its own terms:
+   - Music: all rights reserved by its authors, who are named in the game's credits.
+   - Fonts: Pixelify Sans and VT323, under the SIL Open Font License 1.1. The licence texts are in the folder "fonts"
+     of the published game (public/fonts in the source).
+
+5. The game is provided as it is, without any warranty. As far as the law allows, the copyright holder is not liable
+   for damage that arises from its use.
